@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+.ipynb_checkpoints/
+
+catboost_info/
+model*.pkl
+test.ipynb
